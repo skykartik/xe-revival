@@ -17,49 +17,16 @@ All patches listed below have been tested on Intel Iris Xe. If something breaks,
 
 ---
 
-## Quick Links — All Releases
+## Releases
 
 | Game | Fix / Patch | Primary Link | Mirror |
 | :--- | :--- | :--- | :--- |
-| **Resident Evil 9** | XEquiem — Compatibility & crash fix | [GitHub](https://github.com/danyyok/XEquiem) | — |
-| **Marvel's Spider-Man 2** | Visual fix (glitches & broken rendering) | [Nexus Mods](https://www.nexusmods.com/marvelsspiderman2/mods/3284?tab=files) | [Google Drive](https://drive.google.com/file/d/19Eir_5wGI0-VeV1xf6vEP2p5gi6nPIzt/view?usp=sharing) |
+| **Resident Evil 9** | XEquiem — Compatibility & crash fix *(credits: [@danyyok](https://www.youtube.com/@danyyok))* | [GitHub](https://github.com/danyyok/XEquiem) | [Nexus Mods](https://www.nexusmods.com/residentevilrequiem/mods/3442) |
+| **Marvel's Spider-Man 2** | Visual fix — glitches & broken rendering | [Nexus Mods](https://www.nexusmods.com/marvelsspiderman2/mods/3284?tab=files) | [Google Drive](https://drive.google.com/file/d/19Eir_5wGI0-VeV1xf6vEP2p5gi6nPIzt/view?usp=sharing) |
 | **Marvel's Spider-Man: Miles Morales (V2)** | Red artifacts & visual corruption fix | [Nexus Mods](https://www.nexusmods.com/spidermanmilesmorales/mods/895) | — |
 | **Marvel Tokon: Fighting Souls** | Launch & unsupported GPU bypass | [Nexus Mods](https://www.nexusmods.com/MarvelTokonFightingSouls/mods/29) | [Google Drive](https://drive.google.com/file/d/1XQQnc_Xulthb6_PAIc8SG45jx-b3q3ZN/view?usp=sharing) |
 | **Forza Horizon 6 (V1.5)** | Startup crash & severe red visuals fix | [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2298) | [Google Drive](https://drive.google.com/file/d/1oHFpdDw-I497mp7gM3OpIZ_Q_rfFjxsC/view?usp=sharing) |
-| **Star Wars Jedi: Survivor** | Compatibility, illumination & Atomic64 fix + FPS profiles | [Nexus Mods](https://www.nexusmods.com/starwarsjedisurvivor/mods/623) | [Google Drive](https://drive.google.com/file/d/1VjQFHVbyrEfaZ5UirDNqW6S2z49qspmi/view?usp=sharing) |
-
----
-
-## Game Fix Details
-
-### Resident Evil 9 — XEquiem
-Fixes compatibility issues and crashes on Intel Iris Xe.
-- **Download:** [GitHub — danyyok/XEquiem](https://github.com/danyyok/XEquiem)
-- **Credits:** [@danyyok](https://www.youtube.com/@danyyok) · [@TechSavvyMath](https://www.youtube.com/@TechSavvyMath) and testers
-
-### Marvel's Spider-Man 2 — Visual Fix
-Fixes visual glitches and broken rendering on Intel Iris Xe.
-- **Download:** [Nexus Mods](https://www.nexusmods.com/marvelsspiderman2/mods/3284?tab=files)
-- **Mirror:** [Google Drive](https://drive.google.com/file/d/19Eir_5wGI0-VeV1xf6vEP2p5gi6nPIzt/view?usp=sharing)
-
-### Marvel's Spider-Man: Miles Morales V2 — Red Artifacts Fix
-Removes red artifacts and visual corruption on Intel Iris Xe.
-- **Download:** [Nexus Mods](https://www.nexusmods.com/spidermanmilesmorales/mods/895)
-
-### Marvel Tokon: Fighting Souls — Bypass
-Bypasses launch blocks and unsupported GPU errors on Intel Iris Xe.
-- **Download:** [Nexus Mods](https://www.nexusmods.com/MarvelTokonFightingSouls/mods/29)
-- **Mirror:** [Google Drive](https://drive.google.com/file/d/1XQQnc_Xulthb6_PAIc8SG45jx-b3q3ZN/view?usp=sharing)
-
-### Forza Horizon 6 V1.5 — Crash and Red Visuals Fix
-Bypasses the startup crash and fixes the severe red visuals the game had on Intel Iris Xe.
-- **Download:** [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2298)
-- **Mirror:** [Google Drive](https://drive.google.com/file/d/1oHFpdDw-I497mp7gM3OpIZ_Q_rfFjxsC/view?usp=sharing)
-
-### Star Wars Jedi: Survivor — Compatibility Fix
-Fixes corrupt illumination and Atomic64 values on Intel Iris Xe, and includes potato and performance profiles for extra FPS.
-- **Download:** [Nexus Mods](https://www.nexusmods.com/starwarsjedisurvivor/mods/623)
-- **Mirror:** [Google Drive](https://drive.google.com/file/d/1VjQFHVbyrEfaZ5UirDNqW6S2z49qspmi/view?usp=sharing)
+| **Star Wars Jedi: Survivor** | Compatibility, corrupt illumination & Atomic64 fix + potato/performance FPS profiles | [Nexus Mods](https://www.nexusmods.com/starwarsjedisurvivor/mods/623) | [Google Drive](https://drive.google.com/file/d/1VjQFHVbyrEfaZ5UirDNqW6S2z49qspmi/view?usp=sharing) |
 
 ---
 
@@ -67,11 +34,7 @@ Fixes corrupt illumination and Atomic64 values on Intel Iris Xe, and includes po
 
 Something crashing, flickering, or broken after a game/driver update?
 1. Join **[XE Revival on Discord](https://discord.gg/GAqyzUMFqg)**.
-2. Post in `#report-bugs` with:
-   - Game name & version
-   - CPU / GPU model (e.g., i5-1135G7 / Intel Iris Xe)
-   - Intel graphics driver version & Windows build
-   - A screenshot or crash message
+2. Post in `#report-bugs` with your game name & version, CPU/GPU model, Intel driver version, Windows build, and a screenshot.
 3. Early test builds are posted in Discord before public Nexus Mods / GitHub updates.
 
 ---
@@ -79,7 +42,7 @@ Something crashing, flickering, or broken after a game/driver update?
 ## FAQ & Safety
 
 **Why does my antivirus sometimes flag custom DLL files?**
-Graphics compatibility fixes often use unsigned proxy DLLs placed next to a game executable. These can occasionally trigger false positives. Always download from the official links listed here, Nexus Mods, or the XE Revival Discord.
+Graphics compatibility fixes often use unsigned proxy DLLs placed next to a game executable, which can occasionally trigger false positives. Always download from the official links listed here, Nexus Mods, or the XE Revival Discord.
 
 **Can I use these in online/anti-cheat games?**
 These patches are meant for **single-player / offline use**. Avoid using proxy DLLs in games with kernel-level anti-cheat.
@@ -93,7 +56,7 @@ No. XE Revival only shares community-made compatibility patches, configuration p
 
 - **Maintainer / YouTube:** [@kartiiyy](https://www.youtube.com/@kartiiyy)
 - **Discord Community:** [XE Revival](https://discord.gg/GAqyzUMFqg)
-- **XEquiem (RE9) Contributors:** [@danyyok](https://www.youtube.com/@danyyok), [@TechSavvyMath](https://www.youtube.com/@TechSavvyMath), and community testers
+- **Resident Evil 9 (XEquiem):** [@danyyok](https://www.youtube.com/@danyyok)
 
 ---
 
