@@ -22,10 +22,10 @@ All patches listed below have been tested on Intel Iris Xe. If something breaks,
 | Game | Fix / Patch | Primary Link | Mirror |
 | :--- | :--- | :--- | :--- |
 | **Resident Evil 9** | XEquiem — Compatibility & crash fix *(credits: [@danyyok](https://www.youtube.com/@danyyok))* | [GitHub](https://github.com/danyyok/XEquiem) | [Nexus Mods](https://www.nexusmods.com/residentevilrequiem/mods/3442) |
-| **Marvel's Spider-Man 2** | Visual fix — glitches & broken rendering | [Nexus Mods](https://www.nexusmods.com/marvelsspiderman2/mods/3284?tab=files) | [Google Drive](https://drive.google.com/file/d/19Eir_5wGI0-VeV1xf6vEP2p5gi6nPIzt/view?usp=sharing) |
+| **Marvel's Spider-Man 2 (V.5 FINAL)** | Visual fix — glitches & broken rendering | [Nexus Mods](https://www.nexusmods.com/marvelsspiderman2/mods/3284) | [Google Drive](https://drive.google.com/file/d/1DcYZLcGFrsvSB5lT6Z9iCC0MjayM0K9n/view?usp=sharing) |
 | **Marvel's Spider-Man: Miles Morales (V2)** | Red artifacts & visual corruption fix | [Nexus Mods](https://www.nexusmods.com/spidermanmilesmorales/mods/895) | — |
 | **Marvel Tokon: Fighting Souls** | Launch & unsupported GPU bypass | [Nexus Mods](https://www.nexusmods.com/MarvelTokonFightingSouls/mods/29) | [Google Drive](https://drive.google.com/file/d/1XQQnc_Xulthb6_PAIc8SG45jx-b3q3ZN/view?usp=sharing) |
-| **Forza Horizon 6 (V1.5)** | Startup crash & severe red visuals fix | [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2298) | [Google Drive](https://drive.google.com/file/d/1oHFpdDw-I497mp7gM3OpIZ_Q_rfFjxsC/view?usp=sharing) |
+| **Forza Horizon 6 (V2)** | Startup crash & severe red visuals fix | [Nexus Mods](https://www.nexusmods.com/forzahorizon6/mods/2298) | [Google Drive](https://drive.google.com/file/d/1N97EOPnJA6BoS5MVjB2ggX-ZDbNqFiEO/view?usp=sharing) |
 | **Star Wars Jedi: Survivor** | Compatibility, corrupt illumination & Atomic64 fix + potato/performance FPS profiles | [Nexus Mods](https://www.nexusmods.com/starwarsjedisurvivor/mods/623) | [Google Drive](https://drive.google.com/file/d/1VjQFHVbyrEfaZ5UirDNqW6S2z49qspmi/view?usp=sharing) |
 
 ---
